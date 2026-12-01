@@ -1,0 +1,7 @@
+kit/
+kit.tar.gz
+media-generation-*.png
+record.log
+*-strategy.md
+*-supervisor.md
+__pycache__/
