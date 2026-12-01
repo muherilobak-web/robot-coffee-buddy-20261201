@@ -1,4 +1,7 @@
 # Copies the finished tiny-robot coffee-buddy artwork to /output/entry.png byte-identically.
+# The final artwork was generated separately (outside this program); this script
+# does not redraw or re-encode it, so the output stays byte-identical and
+# deterministic on every run.
 import os
 import shutil
 
